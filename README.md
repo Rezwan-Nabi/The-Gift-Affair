@@ -6,6 +6,8 @@
 
 The project focuses on creating an attractive and user-friendly frontend experience with colourful UI elements, smooth animations, intuitive navigation, and responsive layouts.
 
+Explore the live application:
+
 🔗 **[The Gift Affair – Live Website](https://the-gift-affair.vercel.app/)**
 
 ## ✨ Key Features
